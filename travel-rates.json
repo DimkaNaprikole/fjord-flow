@@ -1,7 +1,7 @@
 {
   "source": "https://data.norges-bank.no/api/data/EXR/B.EUR+USD+GBP+SEK+DKK+PLN.NOK.SP?format=csv&lastNObservations=30",
   "provider": "Norges Bank",
-  "retrievedAt": "2026-12-23T21:31:08.388Z",
+  "retrievedAt": "2026-12-24T21:28:41.629Z",
   "unit": "NOK per 1 foreign currency unit",
   "series": {
     "DKK": [
